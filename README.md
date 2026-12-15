@@ -195,19 +195,7 @@ The system gives a share of tasks to more than one worker and compares the resul
 
 ## 10. Architecture (C4)
 
-The architecture follows the [C4 model](https://c4model.com/). The diagram sources are written in [C4-PlantUML](https://github.com/plantuml-stdlib/C4-PlantUML) and kept next to the images in [`docs/diagrams`](docs/diagrams).
-
-### System Context diagram
-
-![System Context diagram](docs/diagrams/c4-system-context.png)
-
-Source: [`c4-system-context.puml`](docs/diagrams/c4-system-context.puml)
-
-### Container diagram
-
-![Container diagram](docs/diagrams/c4-container.png)
-
-Source: [`c4-container.puml`](docs/diagrams/c4-container.puml)
+The architecture follows the [C4 model](https://c4model.com/).
 
 | Container | Technology | Responsibility |
 |---|---|---|
